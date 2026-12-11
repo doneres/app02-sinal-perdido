@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tela 2: Dossiê do Caso. NestedScrollView raiz + um único LinearLayout vertical como filho -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollDossie"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo_escuro"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    tools:context=".DossieActivity">
+
+    <LinearLayout
+        android:id="@+id/conteudoDossie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ========== Identificação, título e classificação ========== -->
+        <TextView
+            android:id="@+id/txtClassificacao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:background="@drawable/bg_carimbo"
+            android:letterSpacing="0.1"
+            android:paddingStart="10dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="4dp"
+            android:rotation="-4"
+            android:text="@string/dossie_classificacao"
+            android:textColor="@color/vermelho_carimbo"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtTituloDossie"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/dossie_titulo"
+            android:textColor="@color/texto_claro"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtIdentificacao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="monospace"
+            android:text="@string/dossie_identificacao"
+            android:textColor="@color/verde_radar"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/txtSecaoResumo"
+            style="@style/Texto.Secao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/secao_resumo" />
+
+        <TextView
+            android:id="@+id/txtResumo"
+            style="@style/Texto.Papel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_papel"
+            android:padding="16dp"
+            android:text="@string/texto_resumo" />
+
+        <TextView
+            android:id="@+id/txtSecaoSuspeitos"
+            style="@style/Texto.Secao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/secao_suspeitos" />
+
+        <LinearLayout
+            android:id="@+id/painelSuspeitos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_papel"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/txtSuspeitoHelenaNome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                android:fontFamily="serif"
+                android:text="@string/suspeito_helena_nome"
+                android:textColor="@color/vermelho_carimbo"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtSuspeitoHelenaTexto"
+                style="@style/Texto.Papel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/suspeito_helena_texto" />
+
+            <TextView
+                android:id="@+id/txtSuspeitoTomasNome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:fontFamily="serif"
+                android:text="@string/suspeito_tomas_nome"
+                android:textColor="@color/vermelho_carimbo"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtSuspeitoTomasTexto"
+                style="@style/Texto.Papel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/suspeito_tomas_texto" />
+
+            <TextView
+                android:id="@+id/txtSuspeitoIaraNome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:fontFamily="serif"
+                android:text="@string/suspeito_iara_nome"
+                android:textColor="@color/vermelho_carimbo"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtSuspeitoIaraTexto"
+                style="@style/Texto.Papel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/suspeito_iara_texto" />
+
+            <TextView
+                android:id="@+id/txtSuspeitoCaioNome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:fontFamily="serif"
+                android:text="@string/suspeito_caio_nome"
+                android:textColor="@color/vermelho_carimbo"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtSuspeitoCaioTexto"
+                style="@style/Texto.Papel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/suspeito_caio_texto" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtSecaoEvidenciaTextual"
+            style="@style/Texto.Secao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/secao_evidencia_textual" />
+
+        <LinearLayout
+            android:id="@+id/painelEvidenciaTextual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_papel"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/txtRegistroTecnico"
+                style="@style/Texto.Papel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:textSize="14sp"
+                android:text="@string/texto_evidencia_textual" />
+
+            <TextView
+                android:id="@+id/txtRotuloTabelaMorse"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="serif"
+                android:text="@string/rotulo_tabela_morse"
+                android:textColor="@color/vermelho_carimbo"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtTabelaMorse"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="monospace"
+                android:text="@string/tabela_morse"
+                android:textColor="@color/tinta"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtSecaoEvidenciaVisual"
+            style="@style/Texto.Secao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/secao_evidencia_visual" />
+
+        <!-- Evidência visual: ConstraintLayout com Guideline vertical separando imagem e texto -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/painelEvidenciaVisual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_papel"
+            android:padding="12dp">
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guiaMapa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.52" />
+
+            <ImageView
+                android:id="@+id/imgMapa"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="@string/cd_mapa"
+                android:scaleType="fitCenter"
+                android:src="@drawable/img_mapa_vila"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintEnd_toStartOf="@id/guiaMapa"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- Bias vertical 0.0: a legenda fica alinhada ao topo do mapa -->
+            <TextView
+                android:id="@+id/txtLegendaMapa"
+                style="@style/Texto.Papel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/texto_evidencia_visual"
+                android:textSize="13sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@id/guiaMapa"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.0" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/txtSecaoEvidenciaSonora"
+            style="@style/Texto.Secao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/secao_evidencia_sonora" />
+
+        <!-- Painel de áudio: Chain horizontal (Reproduzir, Pausar, Início) + LinearLayout horizontal (Recuar, Avançar) -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/painelAudio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_painel"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/txtDescricaoAudio"
+                style="@style/Texto.Claro"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/texto_evidencia_sonora"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/txtEstadoAudio"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="8dp"
+                android:fontFamily="monospace"
+                android:text="@string/estado_aguardando"
+                android:textColor="@color/verde_radar"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@id/txtTempoAudio"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/txtDescricaoAudio" />
+
+            <TextView
+                android:id="@+id/txtTempoAudio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:textColor="@color/ambar"
+                android:textSize="14sp"
+                app:layout_constraintBaseline_toBaselineOf="@id/txtEstadoAudio"
+                app:layout_constraintEnd_toEndOf="parent"
+                tools:text="00:00 / 00:32" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReproduzir"
+                style="@style/Widget.Arquivo.Botao"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="4dp"
+                android:text="@string/btn_reproduzir"
+                android:textSize="12sp"
+                app:icon="@android:drawable/ic_media_play"
+                app:iconGravity="top"
+                app:iconPadding="2dp"
+                app:layout_constraintEnd_toStartOf="@id/btnPausar"
+                app:layout_constraintHorizontal_chainStyle="spread"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/txtEstadoAudio" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPausar"
+                style="@style/Widget.Arquivo.Botao"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:text="@string/btn_pausar"
+                android:textSize="12sp"
+                app:icon="@android:drawable/ic_media_pause"
+                app:iconGravity="top"
+                app:iconPadding="2dp"
+                app:layout_constraintEnd_toStartOf="@id/btnInicio"
+                app:layout_constraintStart_toEndOf="@id/btnReproduzir"
+                app:layout_constraintTop_toTopOf="@id/btnReproduzir" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnInicio"
+                style="@style/Widget.Arquivo.Botao"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="@string/btn_inicio"
+                android:textSize="12sp"
+                app:icon="@android:drawable/ic_media_previous"
+                app:iconGravity="top"
+                app:iconPadding="2dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/btnPausar"
+                app:layout_constraintTop_toTopOf="@id/btnReproduzir" />
+
+            <LinearLayout
+                android:id="@+id/linhaSaltos"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/btnReproduzir">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRecuar"
+                    style="@style/Widget.Arquivo.BotaoContorno"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1"
+                    android:text="@string/btn_recuar"
+                    app:icon="@android:drawable/ic_media_rew" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAvancar"
+                    style="@style/Widget.Arquivo.BotaoContorno"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    android:text="@string/btn_avancar"
+                    app:icon="@android:drawable/ic_media_ff"
+                    app:iconGravity="end" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/txtSecaoSolucao"
+            style="@style/Texto.Secao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/secao_solucao" />
+
+        <LinearLayout
+            android:id="@+id/painelSolucao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_painel"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/txtPerguntaSolucao"
+                style="@style/Texto.Claro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/texto_solucao" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilResposta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:hint="@string/hint_resposta">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtResposta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:importantForAutofill="no"
+                    android:inputType="textPersonName|textCapWords"
+                    android:maxLines="1"
+                    android:textColor="@color/texto_claro" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilJustificativa"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="@string/hint_justificativa"
+                app:counterEnabled="true"
+                app:counterTextColor="@color/texto_suave"
+                app:helperText="@string/ajuda_justificativa"
+                app:helperTextTextColor="@color/texto_suave">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtJustificativa"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="top|start"
+                    android:importantForAutofill="no"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:minLines="3"
+                    android:textColor="@color/texto_claro" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnVerificar"
+                style="@style/Widget.Arquivo.Botao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/btn_verificar"
+                app:icon="@android:drawable/ic_menu_search" />
+
+            <TextView
+                android:id="@+id/txtResultado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:lineSpacingMultiplier="1.2"
+                android:textSize="15sp"
+                android:visibility="gone"
+                tools:text="Caso solucionado!"
+                tools:visibility="visible" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtSecaoCreditos"
+            style="@style/Texto.Secao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/secao_creditos" />
+
+        <TextView
+            android:id="@+id/txtCreditos"
+            style="@style/Texto.Papel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_papel"
+            android:padding="16dp"
+            android:text="@string/texto_creditos"
+            android:textSize="13sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVoltarCentral"
+            style="@style/Widget.Arquivo.BotaoContorno"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/btn_voltar_central"
+            app:icon="@android:drawable/ic_menu_revert" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

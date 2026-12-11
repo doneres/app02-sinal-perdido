@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_sinal_042"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_sinal_042"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Arquivo042">
+
+        <!-- Tela 1: Central de Investigação -->
+        <activity
+            android:name=".CentralActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Tela 2: Dossiê do Caso -->
+        <activity
+            android:name=".DossieActivity"
+            android:exported="false"
+            android:parentActivityName=".CentralActivity" />
+    </application>
+
+</manifest>

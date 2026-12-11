@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mapa de Ponta Serena (norte para cima). Marcadores:
+     vermelho = estação, azul = observatório, verde = pousada,
+     amarelo = farol, roxo = casa de Iara -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- terra -->
+    <path
+        android:fillColor="#E4D6B4"
+        android:pathData="M0,0H200V200H0Z" />
+    <!-- serra a oeste -->
+    <path
+        android:fillColor="#CDBE97"
+        android:pathData="M0,60L14,44L26,58L38,40L52,62L40,150L0,160Z" />
+    <!-- vale da pousada -->
+    <path
+        android:fillColor="#C8D6A8"
+        android:pathData="M108,80C118,74 134,76 138,88C142,102 132,116 118,114C104,112 100,90 108,80Z" />
+    <!-- mar a leste -->
+    <path
+        android:fillColor="#7FAFC2"
+        android:pathData="M158,0C148,36 168,64 158,92L148,100L158,108C166,140 150,170 160,200H200V0Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.6"
+        android:strokeWidth="1.5"
+        android:pathData="M172,30q5,-4 10,0q5,4 10,0M174,150q5,-4 10,0q5,4 10,0M176,70q5,-4 10,0" />
+    <!-- estradas -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9C8A66"
+        android:strokeWidth="2.5"
+        android:pathData="M84,100H150M84,100L42,100M84,100V170M84,100V24" />
+    <!-- rosa dos ventos com N -->
+    <path
+        android:fillColor="#2B2620"
+        android:pathData="M24,18L30,40L24,35L18,40Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2B2620"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M20,13V3L28,13V3" />
+    <!-- 1. Estação Rádio Vigia Norte (vermelho, centro) -->
+    <path
+        android:fillColor="#E5484D"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M76,100a8,8 0 1,0 16,0a8,8 0 1,0 -16,0z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2B2620"
+        android:strokeWidth="2"
+        android:pathData="M84,92V80M79,84L84,80L89,84" />
+    <!-- 2. Observatório da Serra (azul, oeste) -->
+    <path
+        android:fillColor="#3B82F6"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M30,104A12,12 0 0,1 54,104Z" />
+    <!-- 3. Pousada Maré Alta (verde, leste, no vale) -->
+    <path
+        android:fillColor="#22A55A"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M114,104V94L121,88L128,94V104Z" />
+    <!-- 4. Farol da Ponta (amarelo, leste, na costa) -->
+    <path
+        android:fillColor="#F5B942"
+        android:strokeColor="#2B2620"
+        android:strokeWidth="1.5"
+        android:pathData="M146,108L149,84H155L158,108Z" />
+    <path
+        android:fillColor="#E5484D"
+        android:pathData="M148,84h8v-5h-8z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F5B942"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M160,78L172,72M160,84H174M144,78L136,74" />
+    <!-- 5. Casa de Iara (roxo, sul) -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M77,176V166L84,160L91,166V176Z" />
+    <!-- vila ao norte -->
+    <path
+        android:fillColor="#B7A47D"
+        android:pathData="M74,20h8v8h-8zM86,16h8v8h-8zM90,28h8v8h-8z" />
+</vector>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Arquivo042" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/verde_radar</item>
+        <item name="colorPrimaryVariant">@color/painel</item>
+        <item name="colorOnPrimary">@color/fundo_escuro</item>
+        <item name="colorSecondary">@color/ambar</item>
+        <item name="colorOnSecondary">@color/fundo_escuro</item>
+        <item name="colorError">@color/vermelho_carimbo</item>
+        <item name="android:windowBackground">@color/fundo_escuro</item>
+        <item name="android:statusBarColor">@color/fundo_escuro</item>
+        <item name="android:navigationBarColor">@color/fundo_escuro</item>
+        <item name="android:textColorPrimary">@color/texto_claro</item>
+        <item name="android:textColorSecondary">@color/texto_suave</item>
+        <item name="textInputStyle">@style/Widget.Arquivo.Campo</item>
+    </style>
+
+    <style name="Widget.Arquivo.Campo" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/verde_radar</item>
+        <item name="hintTextColor">@color/verde_radar</item>
+        <item name="android:textColorHint">@color/texto_suave</item>
+        <item name="boxCornerRadiusTopStart">6dp</item>
+        <item name="boxCornerRadiusTopEnd">6dp</item>
+        <item name="boxCornerRadiusBottomStart">6dp</item>
+        <item name="boxCornerRadiusBottomEnd">6dp</item>
+        <item name="errorTextColor">@color/vermelho_carimbo</item>
+        <item name="boxStrokeErrorColor">@color/vermelho_carimbo</item>
+    </style>
+
+    <style name="Widget.Arquivo.Botao" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/verde_radar</item>
+        <item name="android:textColor">@color/fundo_escuro</item>
+        <item name="cornerRadius">6dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="iconTint">@color/fundo_escuro</item>
+    </style>
+
+    <style name="Widget.Arquivo.BotaoContorno" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/verde_radar</item>
+        <item name="android:textColor">@color/verde_radar</item>
+        <item name="iconTint">@color/verde_radar</item>
+        <item name="cornerRadius">6dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- Título de cada seção do dossiê -->
+    <style name="Texto.Secao" parent="">
+        <item name="android:textColor">@color/ambar</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Texto impresso nas folhas de papel do dossiê -->
+    <style name="Texto.Papel" parent="">
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+        <item name="android:fontFamily">serif</item>
+    </style>
+
+    <style name="Texto.Claro" parent="">
+        <item name="android:textColor">@color/texto_claro</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+</resources>

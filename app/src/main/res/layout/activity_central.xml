@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tela 1: Central de Investigação (ConstraintLayout como raiz) -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/raizCentral"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo_escuro"
+    android:padding="20dp"
+    tools:context=".CentralActivity">
+
+    <ImageView
+        android:id="@+id/imgCaso"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:contentDescription="@string/cd_imagem_caso"
+        android:src="@drawable/ic_sinal_042"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtRotuloCentral"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:letterSpacing="0.15"
+        android:text="@string/central_rotulo"
+        android:textAllCaps="true"
+        android:textColor="@color/verde_radar"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imgCaso" />
+
+    <TextView
+        android:id="@+id/txtTituloCaso"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text="@string/central_titulo"
+        android:textColor="@color/texto_claro"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtRotuloCentral" />
+
+    <TextView
+        android:id="@+id/txtOrientacao"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:text="@string/central_orientacao"
+        android:textColor="@color/texto_suave"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtTituloCaso" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilCodinome"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="@string/hint_codinome"
+        app:startIconDrawable="@android:drawable/ic_menu_myplaces"
+        app:startIconTint="@color/verde_radar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtOrientacao">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edtCodinome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:importantForAutofill="no"
+            android:inputType="textPersonName|textCapWords|textNoSuggestions"
+            android:maxLength="20"
+            android:maxLines="1"
+            android:textColor="@color/texto_claro" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilCodigo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="@string/hint_codigo"
+        app:endIconMode="password_toggle"
+        app:endIconTint="@color/texto_suave"
+        app:helperText="@string/ajuda_codigo"
+        app:helperTextTextColor="@color/texto_suave"
+        app:startIconDrawable="@android:drawable/ic_lock_lock"
+        app:startIconTint="@color/verde_radar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tilCodinome">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edtCodigo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:importantForAutofill="no"
+            android:inputType="numberPassword"
+            android:maxLength="3"
+            android:maxLines="1"
+            android:textColor="@color/texto_claro" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Bias horizontal 0.0: rótulo alinhado à esquerda entre a borda e o valor -->
+    <TextView
+        android:id="@+id/txtRotuloProntidao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/rotulo_prontidao"
+        android:textColor="@color/texto_claro"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@id/txtValorProntidao"
+        app:layout_constraintEnd_toStartOf="@id/txtValorProntidao"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/txtValorProntidao" />
+
+    <TextView
+        android:id="@+id/txtValorProntidao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textColor="@color/ambar"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tilCodigo"
+        tools:text="0%" />
+
+    <SeekBar
+        android:id="@+id/seekProntidao"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:max="100"
+        android:progress="0"
+        android:progressBackgroundTint="@color/painel_borda"
+        android:progressTint="@color/ambar"
+        android:thumbTint="@color/ambar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtValorProntidao" />
+
+    <TextView
+        android:id="@+id/txtAjudaProntidao"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="@string/ajuda_prontidao"
+        android:textColor="@color/texto_suave"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/seekProntidao" />
+
+    <!-- Chain horizontal: Limpar + Acessar dossiê. Bias vertical 0.0 cola os botões logo abaixo do formulário -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLimpar"
+        style="@style/Widget.Arquivo.BotaoContorno"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="8dp"
+        android:text="@string/btn_limpar"
+        app:icon="@android:drawable/ic_menu_revert"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btnAcessar"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtAjudaProntidao"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAcessar"
+        style="@style/Widget.Arquivo.Botao"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="@string/btn_acessar"
+        app:icon="@android:drawable/ic_menu_view"
+        app:layout_constraintBottom_toBottomOf="@id/btnLimpar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1.5"
+        app:layout_constraintStart_toEndOf="@id/btnLimpar"
+        app:layout_constraintTop_toTopOf="@id/btnLimpar" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

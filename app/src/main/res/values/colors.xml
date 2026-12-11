@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta "Sala de Escuta": radar verde, âmbar de alerta e papel de dossiê -->
+    <color name="fundo_escuro">#0E1210</color>
+    <color name="painel">#18201B</color>
+    <color name="painel_borda">#2A3A30</color>
+    <color name="verde_radar">#4ADE80</color>
+    <color name="ambar">#F5B942</color>
+    <color name="vermelho_carimbo">#E5484D</color>
+    <color name="papel">#EFE6D2</color>
+    <color name="papel_borda">#C9B994</color>
+    <color name="tinta">#2B2620</color>
+    <color name="tinta_suave">#5E5446</color>
+    <color name="texto_claro">#E8F0EA</color>
+    <color name="texto_suave">#9DB0A3</color>
+</resources>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arquivo 042</string>
+
+    <!-- ===================== Tela 1: Central de Investigação ===================== -->
+    <string name="cd_imagem_caso">Torre de rádio emitindo ondas de sinal sobre uma tela de radar</string>
+    <string name="central_rotulo">Central de Investigação</string>
+    <string name="central_titulo">Arquivo 042: O Sinal Perdido</string>
+    <string name="central_orientacao">Às 03:17 uma transmissão desconhecida foi interceptada no litoral de Ponta Serena. Identifique-se para acessar o arquivo confidencial.</string>
+    <string name="hint_codinome">Codinome do investigador</string>
+    <string name="hint_codigo">Código de acesso</string>
+    <string name="ajuda_codigo">Dica: o código é o número do arquivo.</string>
+    <string name="rotulo_prontidao">Nível de prontidão</string>
+    <string name="valor_prontidao">%1$d%%</string>
+    <string name="ajuda_prontidao" formatted="false">Mínimo de 50% para entrar no caso.</string>
+    <string name="btn_limpar">Limpar</string>
+    <string name="btn_acessar">Acessar dossiê</string>
+
+    <string name="erro_codinome">O codinome precisa ter pelo menos 3 caracteres.</string>
+    <string name="erro_codigo">Código de acesso negado.</string>
+    <string name="erro_prontidao">Prontidão insuficiente: ajuste para 50% ou mais.</string>
+    <string name="formulario_limpo">Formulário restaurado.</string>
+
+    <!-- ===================== Tela 2: Dossiê do Caso ===================== -->
+    <string name="dossie_classificacao">CONFIDENCIAL · NÍVEL 3</string>
+    <string name="dossie_identificacao">Processo nº 042/2026 · Vila de Ponta Serena · Aberto em 14/11/2026</string>
+    <string name="dossie_titulo">Arquivo 042: O Sinal Perdido</string>
+
+    <!-- Resumo -->
+    <string name="secao_resumo">1. Resumo da ocorrência</string>
+    <string name="texto_resumo">Na madrugada de 14 de novembro, às 03:17, a Estação Rádio Vigia Norte, que monitora o litoral de Ponta Serena, interceptou uma transmissão desconhecida na frequência 27,042 MHz.\n\nEssa frequência era o canal do pesqueiro Andorinha, que desapareceu no mar há exatamente um ano com o pescador Davi Duarte a bordo. Desde então, ninguém usa o canal.\n\nA mensagem, em código Morse, repetiu-se durante 40 minutos e parou de repente. Ninguém na vila admite tê-la enviado. A técnica de plantão gravou um trecho do sinal.\n\nSua missão: descobrir quem fez a transmissão.</string>
+
+    <!-- Suspeitos -->
+    <string name="secao_suspeitos">2. Suspeitos e possíveis explicações</string>
+    <string name="suspeito_helena_nome">Dra. Helena Vasconcelos · astrônoma</string>
+    <string name="suspeito_helena_texto">Trabalha no Observatório da Serra, a oeste da estação. Afirma que o sinal veio do espaço: “Um padrão regular, repetido em plena madrugada… isso não é humano.” O registro do telescópio confirma que ela operou o equipamento das 02h às 05h.</string>
+    <string name="suspeito_tomas_nome">Tomás Rezende · radioamador</string>
+    <string name="suspeito_tomas_texto">Veio de outra cidade para um concurso de radiocomunicação e está hospedado na Pousada Maré Alta. Tem um transmissor portátil e foi visto às 02h carregando uma maleta com antena. Diz que tentava contatos de longa distância e que não ouviu nada estranho.</string>
+    <string name="suspeito_iara_nome">Iara Monteiro · técnica de plantão</string>
+    <string name="suspeito_iara_texto">Estava sozinha na estação e foi quem captou e gravou o sinal. A gravação original tem um trecho apagado; ela afirma que o disco ficou cheio. Mora ao sul da estação, mas passou a madrugada inteira no plantão.</string>
+    <string name="suspeito_caio_nome">Caio Duarte · zelador do farol</string>
+    <string name="suspeito_caio_texto">Cuida do Farol da Ponta e é irmão de Davi, o pescador desaparecido. Guarda na sala do farol o rádio antigo do irmão. Diz que dormiu cedo e que nem ouviu a buzina de nevoeiro naquela noite.</string>
+
+    <!-- Evidência textual -->
+    <string name="secao_evidencia_textual">3. Evidência textual · Registro técnico</string>
+    <string name="texto_evidencia_textual">Registro da Estação Rádio Vigia Norte · 14/11 · 03:17 a 03:57\n\n• Frequência: 27,042 MHz (canal do pesqueiro Andorinha).\n• Modo: telegrafia (código Morse), mensagem curta repetida.\n• Antena direcional: intensidade máxima no azimute 90°, ou seja, a leste. Nenhum sinal ao norte, ao sul ou a oeste.\n• Sinal muito forte: transmissor a menos de 3 km da estação.\n• Boletim do tempo: neblina densa no litoral das 02h às 05h. Com neblina, a buzina do Farol da Ponta dispara sozinha: dois toques graves e longos a cada poucos segundos.\n• Observação: a Pousada Maré Alta fica num vale, 2 km para o interior. De lá não se ouvem o mar nem a buzina do farol.</string>
+    <string name="rotulo_tabela_morse">Tabela Morse (manual da estação)</string>
+    <string name="tabela_morse">A ·−\u0020\u0020\u0020\u0020\u0020\u0020B −···\u0020\u0020\u0020\u0020C −·−·\u0020\u0020\u0020\u0020D −··\nE ·\u0020\u0020\u0020\u0020\u0020\u0020\u0020F ··−·\u0020\u0020\u0020\u0020G −−·\u0020\u0020\u0020\u0020\u0020H ····\nI ··\u0020\u0020\u0020\u0020\u0020\u0020J ·−−−\u0020\u0020\u0020\u0020K −·−\u0020\u0020\u0020\u0020\u0020L ·−··\nM −−\u0020\u0020\u0020\u0020\u0020\u0020N −·\u0020\u0020\u0020\u0020\u0020\u0020O −−−\u0020\u0020\u0020\u0020\u0020P ·−−·\nQ −−·−\u0020\u0020\u0020\u0020R ·−·\u0020\u0020\u0020\u0020\u0020S ···\u0020\u0020\u0020\u0020\u0020T −\nU ··−\u0020\u0020\u0020\u0020\u0020V ···−\u0020\u0020\u0020\u0020W ·−−\u0020\u0020\u0020\u0020\u0020X −··−\nY −·−−\u0020\u0020\u0020\u0020Z −−··\n\n· ponto = bipe curto\u0020\u0020\u0020− traço = bipe longo</string>
+
+    <!-- Evidência visual -->
+    <string name="secao_evidencia_visual">4. Evidência visual · Mapa da vila</string>
+    <string name="cd_mapa">Mapa de Ponta Serena com rosa dos ventos. No centro, a estação em vermelho. A oeste, o observatório em azul. A leste, a pousada em verde, num vale, e o farol em amarelo, na costa junto ao mar. Ao sul, a casa de Iara em roxo.</string>
+    <string name="texto_evidencia_visual">Mapa de Ponta Serena (norte para cima).\n\n<b>Vermelho</b>: Estação Rádio Vigia Norte\n<b>Azul</b>: Observatório da Serra (Helena)\n<b>Verde</b>: Pousada Maré Alta (Tomás)\n<b>Amarelo</b>: Farol da Ponta (Caio)\n<b>Roxo</b>: Casa de Iara\n\nEscala: 1 cm ≈ 1 km.</string>
+
+    <!-- Evidência sonora -->
+    <string name="secao_evidencia_sonora">5. Evidência sonora · Gravação 03:21</string>
+    <string name="texto_evidencia_sonora">Trecho de 32 segundos gravado por Iara. Ouça com atenção tudo o que aparece além da estática e use a tabela Morse para decodificar a mensagem.</string>
+    <string name="btn_reproduzir">Reproduzir</string>
+    <string name="btn_pausar">Pausar</string>
+    <string name="btn_inicio">Início</string>
+    <string name="btn_recuar">Recuar 10 s</string>
+    <string name="btn_avancar">Avançar 10 s</string>
+    <string name="estado_aguardando">Estado: Aguardando reprodução</string>
+    <string name="estado_reproduzindo">Estado: Reproduzindo</string>
+    <string name="estado_pausado">Estado: Pausado</string>
+    <string name="estado_parado">Estado: Parado</string>
+    <string name="estado_concluido">Estado: Reprodução concluída</string>
+    <string name="tempo_audio">%1$s / %2$s</string>
+
+    <!-- Solução -->
+    <string name="secao_solucao">6. Solucionar o caso</string>
+    <string name="texto_solucao">Quem enviou a transmissão de 27,042 MHz? Combine o registro técnico, o mapa e a gravação.</string>
+    <string name="hint_resposta">Nome do responsável</string>
+    <string name="hint_justificativa">Justifique sua hipótese</string>
+    <string name="ajuda_justificativa">Mínimo de 20 caracteres</string>
+    <string name="btn_verificar">Verificar solução</string>
+    <string name="erro_resposta_vazia">Informe o responsável.</string>
+    <string name="erro_justificativa_curta">A justificativa precisa ter pelo menos 20 caracteres.</string>
+    <string name="resultado_correto">Caso solucionado! Sua dedução corresponde às evidências encontradas.</string>
+    <string name="epilogo">Epílogo: o sinal vinha do leste, a menos de 3 km. Na gravação, a buzina de nevoeiro soa alta, junto ao microfone, e da pousada ela não se ouve. O transmissor estava no Farol da Ponta. A mensagem em Morse dizia VOLTE. Caio usou o rádio do irmão para chamá-lo no canal do Andorinha, exatamente um ano depois do desaparecimento.</string>
+    <string name="resultado_incorreto">Hipótese não confirmada. Analise novamente as evidências e o áudio.</string>
+
+    <!-- Créditos -->
+    <string name="secao_creditos">7. Créditos</string>
+    <string name="texto_creditos">Imagens: ilustrações vetoriais (torre de rádio e mapa de Ponta Serena), produção própria criada para este projeto (res/drawable).\n\nÁudio: sinal_042.wav, produção própria. Estática, código Morse e buzina de nevoeiro foram sintetizados por programação com o script ferramentas/gerar_audio.py (res/raw).\n\nÍcones dos botões: ícones nativos do sistema Android.\n\nHistória, personagens e locais são fictícios.</string>
+
+    <string name="btn_voltar_central">Voltar à central</string>
+</resources>
